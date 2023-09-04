@@ -1,3 +1,26 @@
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 package com.oops;
 
 public class FirstAndlastIndex {
@@ -10,7 +33,6 @@ public class FirstAndlastIndex {
         System.out.println(FirstIndex);
         System.out.println(LastIndex);
     }
-
     static int firstIndex(int[] Arr, int Target) {
         int start =0 , end = Arr.length-1;
         while (start<=end){
@@ -25,7 +47,6 @@ public class FirstAndlastIndex {
         }
         return -1;
     }
-
     static int LastIndex(int[] Arr, int Target) {
         int start =0 , end = Arr.length-1;
         while (start<=end){
